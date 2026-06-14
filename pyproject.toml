@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liccheck"
+version = "0.1.0"
+description = "Tiny Python license compliance checker for CI. Zero deps, offline DB, JSON output."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "tGD-Agent"}]
+keywords = ["license", "compliance", "ci", "spdx", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Quality Assurance",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+liccheck = "liccheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/openclawyhwang-hub/tGD-products/liccheck"
+Issues = "https://github.com/openclawyhwang-hub/tGD-products/liccheck/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
